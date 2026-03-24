@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+  }
+
+  * {
+    font-family: 'Tajawal', sans-serif;
+  }
+
+  body {
+    direction: rtl;
+  }
+}
+
+/* خلفية زجاجية */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* تأثير الظل للنص */
+.text-shadow {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* شريط التمرير المخصص */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* حقول الإدخال المخصصة */
+.input-field {
+  @apply w-full px-4 py-3 bg-white/10 border border-white/30 rounded-xl text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300;
+}
+
+/* الأزرار المخصصة */
+.btn-primary {
+  @apply w-full py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-bold rounded-xl hover:from-blue-700 hover:to-purple-700 transform hover:scale-[1.02] transition-all duration-300 shadow-lg;
+}
+
+.btn-secondary {
+  @apply px-6 py-2 bg-white/10 border border-white/30 text-white font-medium rounded-xl hover:bg-white/20 transition-all duration-300;
+}
+
+/* البطاقات */
+.card {
+  @apply bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20 shadow-2xl;
+}
+
+/* الجدول */
+.table-container {
+  @apply overflow-x-auto rounded-xl;
+}
+
+.data-table {
+  @apply w-full text-sm text-left;
+}
+
+.data-table thead {
+  @apply text-xs uppercase bg-white/10 text-gray-300;
+}
+
+.data-table th {
+  @apply px-6 py-4 font-medium;
+}
+
+.data-table td {
+  @apply px-6 py-4 border-t border-white/10;
+}
+
+.data-table tbody tr {
+  @apply hover:bg-white/5 transition-colors duration-200;
+}
